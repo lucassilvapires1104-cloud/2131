@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vexbotoptimizer",
+  "version": "${version}",
+  "name": "VexBot Optimizer",
+  "description": "Monitor de desempenho do servidor e diagnóstico de carga para testes com muitos bots.",
+  "authors": ["USMP"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "br.usmp.vexbotoptimizer.VexBotOptimizer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
